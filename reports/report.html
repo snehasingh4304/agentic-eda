@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>AI EDA Report</title>
+
+<style>
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+    margin:40px;
+}
+img{
+    width:700px;
+    max-width:100%;
+    display:block;
+    margin:20px auto;
+    border-radius:10px;
+    box-shadow:0px 0px 15px rgba(0,0,0,0.2);
+}
+
+.container{
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+
+h1{
+    color:#1565c0;
+}
+
+h2{
+    color:#2e7d32;
+    margin-top:30px;
+}
+
+h3{
+    color:#ef6c00;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>AI Exploratory Data Analysis Report</h1>
+<h2>Dataset Overview</h2>
+<ul>
+<li><strong>Rows:</strong> 150</li>
+<li><strong>Columns:</strong> 6</li>
+<li><strong>Memory Usage:</strong> 9.11 KB</li>
+</ul>
+<h3>Numerical Columns</h3>
+<ul>
+<li>Id</li>
+<li>SepalLengthCm</li>
+<li>SepalWidthCm</li>
+<li>PetalLengthCm</li>
+<li>PetalWidthCm</li>
+</ul>
+<h3>Categorical Columns</h3>
+<ul>
+<li>Species</li>
+</ul>
+<hr />
+<h2>Data Quality Report</h2>
+<p><strong>Duplicate Rows:</strong> 0</p>
+<h3>Missing Values</h3>
+<ul>
+<li>Id: 0</li>
+<li>SepalLengthCm: 0</li>
+<li>SepalWidthCm: 0</li>
+<li>PetalLengthCm: 0</li>
+<li>PetalWidthCm: 0</li>
+<li>Species: 0</li>
+</ul>
+<h3>Outliers</h3>
+<ul>
+<li>SepalLengthCm: 0</li>
+<li>SepalWidthCm: 4</li>
+<li>PetalLengthCm: 0</li>
+<li>PetalWidthCm: 0</li>
+</ul>
+<p><strong>Quality Score:</strong> 100.0%</p>
+<hr />
+<h2>Statistical Summary</h2>
+<h3>SepalLengthCm</h3>
+<ul>
+<li>Mean: 5.84</li>
+<li>Median: 5.80</li>
+<li>Minimum: 4.30</li>
+<li>Maximum: 7.90</li>
+<li>Variance: 0.69</li>
+<li>Standard Deviation: 0.83</li>
+<li>Skewness: 0.31</li>
+<li>Kurtosis: -0.55</li>
+</ul>
+<h3>SepalWidthCm</h3>
+<ul>
+<li>Mean: 3.05</li>
+<li>Median: 3.00</li>
+<li>Minimum: 2.00</li>
+<li>Maximum: 4.40</li>
+<li>Variance: 0.19</li>
+<li>Standard Deviation: 0.43</li>
+<li>Skewness: 0.33</li>
+<li>Kurtosis: 0.29</li>
+</ul>
+<h3>PetalLengthCm</h3>
+<ul>
+<li>Mean: 3.76</li>
+<li>Median: 4.35</li>
+<li>Minimum: 1.00</li>
+<li>Maximum: 6.90</li>
+<li>Variance: 3.11</li>
+<li>Standard Deviation: 1.76</li>
+<li>Skewness: -0.27</li>
+<li>Kurtosis: -1.40</li>
+</ul>
+<h3>PetalWidthCm</h3>
+<ul>
+<li>Mean: 1.20</li>
+<li>Median: 1.30</li>
+<li>Minimum: 0.10</li>
+<li>Maximum: 2.50</li>
+<li>Variance: 0.58</li>
+<li>Standard Deviation: 0.76</li>
+<li>Skewness: -0.10</li>
+<li>Kurtosis: -1.34</li>
+</ul>
+<hr />
+<h2>Generated Visualizations</h2>
+<h3>Id_boxplot.png</h3>
+<p><img src="Id_boxplot.png" width="700"></p>
+<p><br><br></p>
+<h3>Id_histogram.png</h3>
+<p><img src="Id_histogram.png" width="700"></p>
+<p><br><br></p>
+<h3>PassengerId_boxplot.png</h3>
+<p><img src="PassengerId_boxplot.png" width="700"></p>
+<p><br><br></p>
+<h3>PassengerId_histogram.png</h3>
+<p><img src="PassengerId_histogram.png" width="700"></p>
+<p><br><br></p>
+<h3>PetalLengthCm_boxplot.png</h3>
+<p><img src="PetalLengthCm_boxplot.png" width="700"></p>
+<p><br><br></p>
+<h3>PetalLengthCm_histogram.png</h3>
+<p><img src="PetalLengthCm_histogram.png" width="700"></p>
+<p><br><br></p>
+<h3>PetalWidthCm_boxplot.png</h3>
+<p><img src="PetalWidthCm_boxplot.png" width="700"></p>
+<p><br><br></p>
+<h3>PetalWidthCm_histogram.png</h3>
+<p><img src="PetalWidthCm_histogram.png" width="700"></p>
+<p><br><br></p>
+<h3>SepalLengthCm_boxplot.png</h3>
+<p><img src="SepalLengthCm_boxplot.png" width="700"></p>
+<p><br><br></p>
+<h3>SepalLengthCm_histogram.png</h3>
+<p><img src="SepalLengthCm_histogram.png" width="700"></p>
+<p><br><br></p>
+<h3>SepalWidthCm_boxplot.png</h3>
+<p><img src="SepalWidthCm_boxplot.png" width="700"></p>
+<p><br><br></p>
+<h3>SepalWidthCm_histogram.png</h3>
+<p><img src="SepalWidthCm_histogram.png" width="700"></p>
+<p><br><br></p>
+<h3>Survived_boxplot.png</h3>
+<p><img src="Survived_boxplot.png" width="700"></p>
+<p><br><br></p>
+<h3>Survived_histogram.png</h3>
+<p><img src="Survived_histogram.png" width="700"></p>
+<p><br><br></p>
+<h3>correlation_heatmap.png</h3>
+<p><img src="correlation_heatmap.png" width="700"></p>
+<p><br><br></p>
+<hr />
+<h2>AI Generated Insights</h2>
+<h3>Report on Iris Dataset</h3>
+<h4>1. Executive Summary</h4>
+<p>This dataset contains information about iris flowers, including their sepal length, sepal width, petal length, petal width, and species. The dataset has a total of 150 entries with six columns: <code>Id</code>, <code>SepalLengthCm</code>, <code>SepalWidthCm</code>, <code>PetalLengthCm</code>, <code>PetalWidthCm</code>, and <code>Species</code>. After thorough analysis, no missing or duplicate rows were found, indicating the data is clean. The dataset shows strong correlations between various features, particularly petal length and width with sepal length and width.</p>
+<h4>2. Data Quality Assessment</h4>
+<ul>
+<li><strong>Missing Values:</strong> No missing values are present in any of the columns.</li>
+<li><strong>Duplicate Rows:</strong> There are no duplicate rows in the dataset.</li>
+<li><strong>Outliers:</strong></li>
+<li>Outliers were detected in <code>SepalWidthCm</code> with four instances, indicating potential anomalies that might need further investigation.</li>
+</ul>
+<h4>3. Statistical Findings</h4>
+<p><strong>Numeric Columns Summary:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Mean</th>
+<th>Median</th>
+<th>Mode</th>
+<th>Min</th>
+<th>Max</th>
+<th>Variance</th>
+<th>Std Dev</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SepalLengthCm</td>
+<td>5.8433</td>
+<td>5.800</td>
+<td>5.0</td>
+<td>4.3</td>
+<td>7.9</td>
+<td>0.6856</td>
+<td>0.8281</td>
+</tr>
+<tr>
+<td>SepalWidthCm</td>
+<td>3.0540</td>
+<td>3.000</td>
+<td>3.0</td>
+<td>2.0</td>
+<td>4.4</td>
+<td>0.1880</td>
+<td>0.4336</td>
+</tr>
+<tr>
+<td>PetalLengthCm</td>
+<td>3.7587</td>
+<td>4.350</td>
+<td>1.5</td>
+<td>1.0</td>
+<td>6.9</td>
+<td>3.1132</td>
+<td>1.7644</td>
+</tr>
+<tr>
+<td>PetalWidthCm</td>
+<td>1.1987</td>
+<td>1.300</td>
+<td>0.2</td>
+<td>0.1</td>
+<td>2.5</td>
+<td>0.5824</td>
+<td>0.7632</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Summary Statistics:</strong></p>
+<ul>
+<li><strong>SepalLengthCm:</strong> Mean is slightly higher than the median, suggesting a slight right skewness.</li>
+<li><strong>SepalWidthCm:</strong> Skewness and kurtosis indicate a relatively normal distribution with moderate tail behavior.</li>
+<li><strong>PetalLengthCm &amp; PetalWidthCm:</strong> Both have higher means compared to their medians, indicating a right-skewed distribution with high variance.</li>
+</ul>
+<h4>4. Correlation Analysis</h4>
+<p>The correlation matrix shows strong positive correlations between features:</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>SepalLengthCm</th>
+<th>SepalWidthCm</th>
+<th>PetalLengthCm</th>
+<th>PetalWidthCm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>SepalLengthCm</strong></td>
+<td>1.000</td>
+<td>-0.109</td>
+<td>0.872</td>
+<td>0.818</td>
+</tr>
+<tr>
+<td><strong>SepalWidthCm</strong></td>
+<td>-0.109</td>
+<td>1.000</td>
+<td>-0.421</td>
+<td>-0.357</td>
+</tr>
+<tr>
+<td><strong>PetalLengthCm</strong></td>
+<td>0.872</td>
+<td>-0.421</td>
+<td>1.000</td>
+<td>0.963</td>
+</tr>
+<tr>
+<td><strong>PetalWidthCm</strong></td>
+<td>0.818</td>
+<td>-0.357</td>
+<td>0.963</td>
+<td>1.000</td>
+</tr>
+</tbody>
+</table>
+<p>The strong positive correlations suggest that features like <code>SepalLengthCm</code>, <code>PetalLengthCm</code>, and <code>PetalWidthCm</code> are highly related, which could affect the model's performance if not handled properly.</p>
+<h4>5. Feature Engineering Suggestions</h4>
+<ul>
+<li><strong>Feature Scaling:</strong> Given the high variability in some features (e.g., PetalLengthCm), consider applying scaling techniques like MinMaxScaler or StandardScaler.</li>
+<li><strong>Dimensionality Reduction:</strong> Principal Component Analysis (PCA) could be useful to reduce dimensionality while retaining most of the variance.</li>
+</ul>
+<h4>6. Machine Learning Recommendations</h4>
+<ul>
+<li><strong>Model Selection:</strong> Given the strong correlations, models that can handle multicollinearity should be preferred, such as Ridge Regression or Lasso Regression.</li>
+<li><strong>Cross-Validation:</strong> Use k-fold cross-validation to ensure robust model performance and avoid overfitting.</li>
+<li><strong>Classification Models:</strong> For the <code>Species</code> prediction task, consider using decision trees, random forests, or support vector machines (SVMs) with appropriate parameter tuning.</li>
+</ul>
+<h4>7. Final Conclusion</h4>
+<p>The Iris dataset is well-prepared without any missing values or duplicates. The strong correlations between features suggest that they are highly interrelated. To effectively leverage this data for machine learning tasks:</p>
+<ul>
+<li><strong>Feature Engineering</strong> should focus on scaling and potentially reducing dimensionality.</li>
+<li><strong>Model Selection</strong> should consider algorithms robust to multicollinearity and use techniques like cross-validation to ensure the model's generalizability.</li>
+</ul>
+<p>By following these recommendations, we can build a reliable predictive model for classifying iris flower species based on their morphological features.</p>
+<hr />
+<h2>End of Report</h2>
+
+</div>
+
+</body>
+
+</html>
